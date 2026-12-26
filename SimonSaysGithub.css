@@ -1,0 +1,56 @@
+body{
+    text-align: center;
+}
+
+.line1{
+    display: flex;
+    justify-content: center;
+}
+
+.line2{
+    display: flex;
+    justify-content: center;
+}
+
+.pink {
+    background-color: #D65077;
+}
+
+.orange {
+    background-color: #FB903C;
+}
+
+.teal {
+    background-color: #57A0B9;
+}
+
+.blue {
+    background-color: #7694F7;
+}
+
+.btn{
+    height: min(35vw,200px);
+    width: min(35vw,200px);
+    border-radius: 20%;
+    border: solid 10px black;
+    margin: 10px 10px 10px 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+}
+
+.flash{
+    background-color: white;
+}
+
+.userFlash{
+    background-color: green;
+}
+
+@media (max-width : 600px){
+    .btn{
+        border: solid 6px black;
+        margin: 6px;
+    }
+}
