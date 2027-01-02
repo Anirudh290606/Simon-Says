@@ -44,5 +44,3 @@ Simon-Says/
 ## 👨‍💻 Author
 
 Developed as a JavaScript learning project.
-# hello
-world 
